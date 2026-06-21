@@ -1,2 +1,2 @@
 # taylorMade
-Design for taylorMade site
+Initial design for taylorMade site
